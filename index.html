@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hi baby for you! ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>These are for you! ❤️</h1>
+<p>Choose one to open</p>
+
+<div class="container">
+
+<div class="card" onclick="showPhoto()">
+<img src="camera.png">
+<h2>Camera</h2>
+</div>
+
+<div class="card" onclick="showLetter()">
+<img src="bottle.png">
+<h2>Bottle</h2>
+</div>
+
+<div class="card" onclick="birthdayAnimation()">
+<img src="star.png">
+<h2>Star</h2>
+</div>
+
+</div>
+
+<div id="popup" class="popup">
+
+<div class="popup-content">
+
+<span onclick="closePopup()" class="close">&times;</span>
+
+<div id="content"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
